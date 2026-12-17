@@ -1,29 +1,19 @@
 # Modul 2 Praktikum - Nusantara Cerdas Mobile
 
-Repositori: https://github.com/Dimas-Situmorang/modul2-praktikum-nusantara
-
-Laporan PDF: [output/pdf/Modul2_Praktikum_707012400086_Dimas_Setiawan_Situmorang.pdf](output/pdf/Modul2_Praktikum_707012400086_Dimas_Setiawan_Situmorang.pdf)
+Aplikasi Flutter untuk soal praktikum Modul 2 PPBL.
 
 ## Fitur
 
 - NavigationBar dan NavigationRail adaptif.
-- NavigationDrawer, named route, dan halaman route tidak dikenal.
-- Tab Perizinan, Kesehatan, dan Transportasi; detail layanan dan hasil pengajuan.
-- Halaman riwayat dengan FloatingActionButton dan BottomAppBar.
+- Drawer, tab kategori, named route, detail buku, dan penanganan route tidak dikenal.
 
-## Menjalankan aplikasi
+## Menjalankan
 
-```sh
 flutter pub get
 flutter run -d emulator-5554
-```
 
-## Dokumentasi
+## Pengumpulan
 
-Tangkapan layar emulator tersedia di [`docs/screenshots/`](docs/screenshots/).
+[Laporan PDF Modul 2 (praktikum + tugas akhir)](https://github.com/Dimas-Situmorang/modul2-praktikum-nusantara/blob/main/output/pdf/Modul2_707012400086_Dimas_Setiawan_Situmorang.pdf)
 
-## Identitas
-
-Dimas Setiawan Situmorang - 707012400086  
-PPBL - SIKC 48-03 - Telkom University  
-Tahun akademik 2026-2027
+Repo Soal Tugas Akhir IKAPI Jabar: https://github.com/Dimas-Situmorang/modul2-tubes-ikapi-jabar
